@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "run_timestamp": "2026-12-14T19:29:21.970380+00:00",
+    "data_source": "data/raw/mit-supercloud/datacenter-challenge/202201/gpu/0000/10047800340911-r4858666-n830961.csv",
+    "window_minutes": 5,
+    "window_count": 4,
+    "node_count": 1,
+    "sensor_gap_count": 0,
+    "idle_window_count": 0,
+    "power_sample_count": 8219,
+    "peak_window_power_kw": 0.12369898780487805,
+    "mean_gpu_util_pct": 73.6386456072158,
+    "max_observed_temp_c": 43.0,
+    "pue_sample_count": 0,
+    "queue_wait_sample_count": 0,
+    "power_scope": "Per-GPU device telemetry",
+    "power_cap_kw": 0.12339654025868711,
+    "power_cap_method": "95th percentile"
+  },
+  "bottleneck_event_count": 0,
+  "bottleneck_duration_minutes": 0,
+  "loss_bill": {
+    "line_items": [],
+    "event_count": 0,
+    "estimated_total_cost_usd": 0,
+    "energy_cost_usd": 0,
+    "demand_cost_usd": 0,
+    "capacity_opportunity_cost_usd": 0,
+    "constrained_capacity_kwh": 0,
+    "delay_hours": 0
+  },
+  "scenario": {
+    "interventions": [
+      "Apply dynamic power guardrails during windows above the configured power cap.",
+      "Prioritize queue handling during high-utilization windows."
+    ],
+    "baseline": {
+      "bottleneck_event_count": 0,
+      "bottleneck_duration_minutes": 0,
+      "peak_load_kw": 0.124,
+      "estimated_loss_usd": 0
+    },
+    "post_intervention": {
+      "bottleneck_event_count": 0,
+      "bottleneck_duration_minutes": 0,
+      "peak_load_kw": 0.122,
+      "estimated_loss_usd": 0
+    },
+    "estimated_savings_usd": 0.0,
+    "power_reduction_fraction_applied": 0.12,
+    "queue_wait_reduction_fraction_applied": 0.2
+  },
+  "events": []
+}

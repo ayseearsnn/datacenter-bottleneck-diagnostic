@@ -1,0 +1,14 @@
+window_minutes: 5
+power_cap_percentile: 95
+power_cap_kw: null
+min_sustained_minutes: 15
+temp_warn_c: 80
+pue_warn_threshold: 1.6
+queue_wait_multiplier: 2.0
+unit_power_cost_usd_per_kwh: 0.12
+peak_demand_charge_usd_per_kw: 18.0
+hourly_capacity_opportunity_cost_usd_per_hour: 250.0
+high_load_util_pct: 70
+thermal_headroom_loss_fraction: 0.05
+simulation_power_reduction_fraction: 0.12
+simulation_queue_wait_reduction_fraction: 0.20
